@@ -1,0 +1,39 @@
+# Terraform local state files
+terraform.tfstate
+terraform.tfstate.backup
+
+# Crash log files
+crash.log
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore sensitive variable definitions
+*.tfvars
+*.tfvars.json
+
+# Ignore override files and plan output
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfplan
+*.tfplan
+
+# Ignore Terraform dependency directory
+.terraform/
+
+# Ignore environment-specific IDE/editor files
+*.swp
+*~
+*.bak
+*.tmp
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore generated provider lock file if you do not want it in source control
+# (optional, remove line if you prefer to track this file)
+.terraform.lock.hcl
